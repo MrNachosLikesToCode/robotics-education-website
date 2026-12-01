@@ -51,3 +51,23 @@ h1, h2, h3, h4, h5, h6 {
 html {
   background: rgb(44, 6, 6);
 }
+
+/* Unvisited link */
+  a:link {
+    color: white;
+  }
+
+  /* Visited link */
+  a:visited {
+    color: white;
+  }
+
+  /* Mouse over link */
+  a:hover {
+    color: #ffcc00;
+  }
+
+  /* Selected/clicked link */
+  a:active {
+    color: yellow;
+  }
