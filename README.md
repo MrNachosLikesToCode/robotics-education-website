@@ -1,7 +1,8 @@
 # robotics-education-website
 
-**Update Log**
-12/1/26 - 
+**Update Log** <br>
+
+12/1/26 - <br>
   - Created the project
   - Set-up the Github repository
   - Created the home-page for the website
