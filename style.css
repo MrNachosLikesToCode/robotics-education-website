@@ -5,8 +5,6 @@
 body {
   font-family: 'Arial Narrow', Arial, sans-serif;
   color: white;
-    background-color: #2e1212;
-
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -16,7 +14,6 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Style the header */
 .header {
-  background-color: #2e1212;
   padding: 30px;
   text-align: center;
   font-size: 35px;
@@ -38,7 +35,6 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Style the footer */
 .footer {
-  background-color: #2e1212;
   padding: 10px;
   text-align: center;
 }
@@ -50,7 +46,8 @@ h1, h2, h3, h4, h5, h6 {
   }
 }
 
-html {
-  background-color: rgb(44, 6, 6);
-  min-height: 100%;
+html, body {
+  background: rgb(44, 6, 6) !important;
+  min-height: 100vh;
+  margin: 0;
 }
