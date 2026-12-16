@@ -24,7 +24,8 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Create three equal columns that floats next to each other */
 .lesson-box {
-  float: left;
+  display: block;
+  text-decoration: none;
   width: 33.33%;
   padding: 10px;
   border: 1px solid #ccc;
