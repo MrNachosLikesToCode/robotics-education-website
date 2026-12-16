@@ -7,6 +7,8 @@ body {
   color: white;
   background: rgb(44, 6, 6);
   min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -22,14 +24,24 @@ h1, h2, h3, h4, h5, h6 {
   margin: 20px;
 }
 
+main {
+  flex: 1;
+}
+
 /* Create three equal columns that floats next to each other */
 .lesson-box {
-  display: block;
   text-decoration: none;
-  width: 33.33%;
   padding: 10px;
+  color: white;
   border: 1px solid #ccc;
   background-color: dimgray;
+}
+
+.lesson-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  margin: 20px;
 }
 
 /* Clear floats after the columns */
